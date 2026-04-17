@@ -15,7 +15,7 @@ Quick Account Switcher is a SillyTavern third-party extension that adds a fast a
 
 Use SillyTavern's built-in extension installer with your repository URL:
 
-`https://github.com/migocat/Account-Switcher`
+`https://github.com/EUM27/QuickAccountSwitcher`
 
 You can also install it manually by copying this repository into:
 
